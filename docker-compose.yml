@@ -1,0 +1,17 @@
+services:
+  mud:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: pkuxkx-utf8:latest
+    container_name: pkuxkx
+    working_dir: /mud
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./:/mud
+    ports:
+      - "5555:5555"   # GBK 编码客户端
+      - "6666:6666"   # UTF-8 编码客户端
+      - "8888:8888"   # 网页版 / WebSocket 客户端
