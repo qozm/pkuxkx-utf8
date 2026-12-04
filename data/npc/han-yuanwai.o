@@ -1,6 +1,0 @@
-#/clone/npc/han-yuanwai.c
-dbase (["kar":23,"max_qi":4560,"eff_qi":4560,"age":47,"title":"[1;37m大善人[2;37;0m","shen":200000,"pighead":0,"score":12000,"shen_type":1,"default_actions":,"actions":,"qi":4560,"gender":"男性","max_jing":5620,"name":"韩员外","eff_jing":5620,"inquiry":(["失败":,"fail":,"任务":,"江南八镇":,"map_error":,"地图版错误":,"铁琵琶手":,"复仇":,"finish":,"加入":,"完成":,"fangqi":,"join":,"job":,"done":,"name":"小姓韩，只是一个本分商人。","quest":,"pipa":,"here":"这里是江州城，城北过江就是信阳了。",]),"main_dir":0,"is_hanyuanwai":1,"uni_target":,"combat_exp":2000000,"no_get":1,"id":"han yuanwai","player_num":1,"jing":5620,"chat_msg":({"韩员外自言自语道：「又是一天啊。。」",}),"chat_msg_combat":({,}),"per":12,"chat_chance":2,"race":"人类","chat_chance_combat":100,"attitude":"friendly","level":0,"jingli":3000,"long":"他就是江州城的韩大善人。他看起来四十多岁，细皮嫩肉，保养得相当不错。","max_jingli":3000,"neili":3000,"jiali":60,"max_neili":3000,"dex":35,"con":35,"int":35,"str":35,])
-skills (["taiyi-you":250,"literate":250,"dodge":250,"force":250,"hand":250,"pipa-shou":250,"parry":250,"jiuyin-shengong":250,])
-learned (["taiyi-you":0,"literate":0,"dodge":0,"force":0,"hand":0,"pipa-shou":0,"parry":0,"jiuyin-shengong":0,])
-skill_map (["dodge":"taiyi-you","force":"jiuyin-shengong","hand":"pipa-shou","parry":"pipa-shou",])
-skill_prepare (["hand":"pipa-shou",])

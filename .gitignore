@@ -1,2 +1,7 @@
 .DS_Store
 binaries/
+
+# 游戏运行时生成的文件
+log/
+adm/etc/meteoric
+data/**/*.o

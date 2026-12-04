@@ -1,2 +1,0 @@
-#/data/home/file/p/pal/room1.c
-dbase (["host":"pal","objects":([]),"realmap":"                           致远阁                                           ｜                              [1;32m倒塌的小屋[2;37;0m                                         ｜                              致远阁入口            ","long":"这是一间倒塌了的房间，你还是尽快离开得好。","roomvalue":0,"exits":(["south":"/data/home/file/p/pal/gate","north":"/data/home/file/p/pal/room2",]),"ckecktime":1066128161,"createtime":1065797076,"valid_startroom":0,"no_clean_up":0,"short":"倒塌的小屋","selfcreate":1,"checktime":1150949067,])

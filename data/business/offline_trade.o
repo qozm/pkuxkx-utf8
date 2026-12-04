@@ -1,2 +1,0 @@
-#/d/changan/offline_shop1.c
-dbase (["goods":(["0":(["price":50,"objectname":"[31m水☆麒麟角[2;37;0m","gemlv":3,"gem":1,"ownerid":"zine","gemtype":"jiao","id":"shui jiao","object":"/obj/gem/gem","owner":,]),]),"short":"榷场","no":1,"main_dir":"/d/changan/","long":"这里是玩家可以自行离线交易的榷场，竖着一块牌子(paizi)。","no_task":1,"no_clean_up":0,"outdoors":"changan","realmap":0,])
