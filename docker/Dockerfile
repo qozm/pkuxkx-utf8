@@ -8,17 +8,20 @@ ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
-        ca-certificates curl cmake make g++ bison \
+        ca-certificates git cmake make g++ bison \
         libssl-dev libicu-dev libjemalloc-dev zlib1g-dev \
         libpcre3-dev libmariadb-dev libmariadb-dev-compat \
     && rm -rf /var/lib/apt/lists/*
 
-RUN curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors \
-        "https://codeload.github.com/fluffos/fluffos/tar.gz/refs/tags/${FLUFFOS_TAG}" \
-        -o /tmp/fluffos.tar.gz \
-    && mkdir -p /src/fluffos \
-    && tar -xzf /tmp/fluffos.tar.gz -C /src/fluffos --strip-components=1 \
-    && rm /tmp/fluffos.tar.gz
+RUN git config --global http.postBuffer 1048576000 \
+    && for i in 1 2 3 4 5; do \
+         git clone --depth 1 --branch ${FLUFFOS_TAG} \
+           https://github.com/fluffos/fluffos.git /src/fluffos \
+         && break; \
+         rm -rf /src/fluffos; \
+         sleep 5; \
+       done \
+    && test -f /src/fluffos/CMakeLists.txt
 
 RUN cmake -S /src/fluffos -B /src/fluffos/build \
         -DCMAKE_BUILD_TYPE=Release \

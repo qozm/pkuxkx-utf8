@@ -1,0 +1,15 @@
+# amd64 发布镜像：直接复用官方同版本 FluffOS 静态驱动，避免交叉编译
+FROM --platform=linux/amd64 ghcr.io/fluffos/fluffos:v2019.20220507
+
+ENV LANG=C.UTF-8 \
+    LC_ALL=C.UTF-8
+
+COPY docker/entrypoint.sh /usr/local/bin/entrypoint.sh
+RUN chmod +x /usr/local/bin/entrypoint.sh
+
+WORKDIR /mud
+
+EXPOSE 5555 6666 8888
+
+ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
+CMD ["config.ini"]
