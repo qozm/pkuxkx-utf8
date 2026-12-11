@@ -1,0 +1,6 @@
+apiVersion: v2
+name: pkuxkx-utf8
+description: PKUXKX (北大侠客行) UTF-8 server image placeholder chart
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
