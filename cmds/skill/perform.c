@@ -329,6 +329,10 @@ int main(object me, string arg)
     mapping prepare_skill_map;
     seteuid(getuid());
 
+    /* 自定义绝技：perform wulei [目标]，不依赖任何武学，直接走独立指令 */
+    if (stringp(arg) && (arg == "wulei" || sscanf(arg, "wulei %s", target) == 1))
+        return "/cmds/std/wulei"->main(me, stringp(target) ? target : "");
+
     /* 命令arg格式的检查 */
     // 检查perform有无入参
     if( !arg ) return notify_fail("指令格式 perform xxx.yyy [zzz]\n");
