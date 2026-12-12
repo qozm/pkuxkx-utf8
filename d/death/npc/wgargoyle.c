@@ -42,8 +42,7 @@ void init()
 {
 	::init();
 	if( !previous_object()
-	||	!userp(previous_object())
-	||	wizardp(previous_object()) ) return;
+	||	!userp(previous_object()) ) return;
 	call_out( "death_stage",5, previous_object(), 0 );
 }
 
