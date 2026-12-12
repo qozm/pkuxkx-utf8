@@ -200,6 +200,7 @@ void tell_object(object ob, string str)
 
 varargs void tell_room(mixed ob, string str, object *exclude)
 {
+  if( !arrayp(exclude) ) exclude = ({});
   if( ob ) message("tell_room", str, ob, exclude);
 }
 
